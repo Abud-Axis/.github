@@ -4,13 +4,13 @@ Desenvolvemos software com **AI Engineering** para resolver problemas reais de c
 
 ## 🚀 Projetos
 
-### [Argus AI](https://github.com/alexmabud/abud-axis-portfolio/tree/main/argus-portfolio)
+### [Argus AI](https://github.com/Abud-Axis/abud-axis-portfolio/tree/main/argus-portfolio)
 Plataforma de inteligência operacional para equipes de campo, com busca semântica, reconhecimento facial e análise geoespacial.
 
-### [FlowDash](https://github.com/alexmabud/abud-axis-portfolio/tree/main/FlowDash)
+### [FlowDash](https://github.com/Abud-Axis/abud-axis-portfolio/tree/main/FlowDash)
 Automação financeira para varejo, com redução de 83% no tempo de fechamento de caixa.
 
-📂 [Ver o portfólio completo](https://github.com/alexmabud/abud-axis-portfolio)
+📂 [Ver o portfólio completo](https://github.com/Abud-Axis/abud-axis-portfolio)
 
 ## 📫 Contato
 
