@@ -18,6 +18,9 @@ Criamos **workflows** que coletam dados, geram **relatórios sob demanda** e dis
 ### [Argus AI](https://github.com/Abud-Axis/abud-axis-portfolio/tree/main/argus-portfolio)
 Plataforma de **inteligência operacional** para equipes de campo, com **busca semântica**, **reconhecimento facial** e **análise geoespacial**.
 
+### [Argus Trace](https://github.com/Abud-Axis/abud-axis-portfolio/tree/main/argus-trace-portfolio)
+**Agente de IA** que responde perguntas em **linguagem natural** sobre os dados do Argus, com **grafo de vínculos**, **fontes validadas pelo código** e **avaliação de modelos**.
+
 ### [FlowDash](https://github.com/Abud-Axis/abud-axis-portfolio/tree/main/FlowDash)
 **Automação financeira** para varejo, com **redução de 83%** no tempo de fechamento de caixa.
 
